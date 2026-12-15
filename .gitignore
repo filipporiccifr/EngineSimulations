@@ -1,0 +1,24 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.autosave
+*.slxc
+*.p
+slprj/
+codegen/
+sccprj/
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+resources/project/
+
+# Large intermediate data (keep only small exported results)
+*.mat.tmp
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

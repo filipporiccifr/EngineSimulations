@@ -1,0 +1,11 @@
+# MATLAB text files
+*.m     text diff=matlab eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+
+# Binary MATLAB/Simulink files
+*.mat   binary
+*.slx   binary
+*.mlx   binary
+*.fig   binary
+*.mdl   binary
